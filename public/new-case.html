@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>New Case Token Control</title><link rel="stylesheet" href="/style.css"></head>
+<body class="operator-body"><main class="operator">
+<a href="/">← TV Display</a><div class="court-title">THE SUPREME COURT OF SRI LANKA</div><h1>New Case Filing</h1><p>Token number control</p>
+<label for="pin">Operator PIN</label><input id="pin" type="password" autocomplete="current-password" placeholder="Enter PIN">
+<label for="number">Token number</label><div class="stepper"><button id="minus" type="button">−</button><input id="number" type="number" min="0" max="9999" value="0"><button id="plus" type="button">+</button></div>
+<button class="update" id="update" type="button">UPDATE DISPLAY</button><button class="reset" id="reset" type="button">RESET TO 00</button>
+<div id="message" role="status"></div><div class="current">Currently displayed: <strong id="current">00</strong></div><small>Changes appear automatically on the TV display.</small>
+</main><script src="/operator.js"></script></body></html>

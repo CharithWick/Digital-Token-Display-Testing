@@ -1,0 +1,8 @@
+name = "sc-digital-token-display"
+compatibility_date = "2026-12-30"
+pages_build_output_dir = "./public"
+
+[[d1_databases]]
+binding = "TOKENS"
+database_name = "sc-digital-token-display"
+database_id = "fed9f266-6d22-4720-ac14-4efe77cecf49"
